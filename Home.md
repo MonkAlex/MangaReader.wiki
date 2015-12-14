@@ -1,4 +1,4 @@
-###Readmanga и Adultmanga
+###Readmanga и Mintmanga
 Добавляются ссылки вида http://readmanga.me/berserk
 
 ###Acomics
