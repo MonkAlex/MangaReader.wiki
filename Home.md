@@ -4,10 +4,10 @@
 
 ## Поддерживаемые сайты
 
-[Readmanga и Mintmanga](../Readmanga-и-Mintmanga)
+[Readmanga и Mintmanga](./../Readmanga-и-Mintmanga)
 
-[Acomics](../Acomics)
+[Acomics](./../Acomics)
 
-[Hentaichan](../Hentaichan)
+[Hentaichan](./../Hentaichan)
 
 ## Возможности \ настройки
