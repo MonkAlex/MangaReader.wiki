@@ -38,6 +38,11 @@
     <None Include="Home.md" />
     <None Include="Readmanga-и-Mintmanga.md" />
   </ItemGroup>
+  <ItemGroup>
+    <Content Include="Images\Settings\Main.png" />
+    <Content Include="Images\Settings\Manga.png" />
+    <Content Include="Images\Settings\MangaType.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
        Other similar extension points exist, see Microsoft.Common.targets.
