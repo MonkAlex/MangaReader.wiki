@@ -1,5 +1,3 @@
-﻿#Readmanga и Mintmanga
-
 ## Поддерживаемые сайты
 
  1. http://readmanga.me
