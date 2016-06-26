@@ -5,7 +5,7 @@
 
 ## Формат ссылок
 
-Поддерживаются ссылки на мангу вида http://{host}/*related*/{manga_chapter}, например http://hentaichan.me/related/16666-prilozhenie-dlya-vyzova-demonicy-glava-2.html
+Поддерживаются ссылки на мангу вида http://{host}/**related**/{manga_chapter}, например http://hentaichan.me/related/16666-prilozhenie-dlya-vyzova-demonicy-glava-2.html
 Т.к. на сайте нет единой точки входа для серии, то сработает такая ссылка от любой главы.
 Поддерживается только скачивание манги с несколькими главами, манга из одной главы не должна добавляться в текущей реализации.
 
