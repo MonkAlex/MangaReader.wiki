@@ -1,5 +1,5 @@
 ###Readmanga и Mintmanga
-[Читать](../Grouple)
+[Читать](../Readmanga-и-Mintmanga)
 
 ###Acomics
 Добавляются ссылки вида http://acomics.ru/~thegamercat
