@@ -39,6 +39,7 @@
   <ItemGroup>
     <None Include="Acomics.md" />
     <None Include="Hentaichan.md" />
+    <None Include="Mangachan.md" />
     <None Include="Settings.md" />
     <None Include="Home.md" />
     <None Include="Readmanga-и-Mintmanga.md" />
