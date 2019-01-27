@@ -1,0 +1,29 @@
+## Кросс-платформенная версия программы - MangaReader.Avalonia
+
+С версии 1.47 выпускается альфа версия с поддержкой кросс-платформенного выполнения.
+
+## Требования
+
+### Windows
+
+Общие требования от netcore2 - https://docs.microsoft.com/ru-ru/dotnet/core/windows-prerequisites?tabs=netcore2x
+
+### Linux
+
+Общие требования от netcore2 - https://docs.microsoft.com/ru-ru/dotnet/core/linux-prerequisites?tabs=netcore2x
+
+Проверена работа на Ubuntu 16.04 и Linux Mint 18.3
+
+Для Ubuntu нужно дополнительно установить `libgdiplus`
+Для Mint - `libc6-dev`
+
+### MacOS
+
+Работа на MacOS не проверена.
+
+Общие требования от netcore2 - https://docs.microsoft.com/ru-ru/dotnet/core/macos-prerequisites?tabs=netcore2x
+
+
+## Не работает?
+
+Если программа не запускается на какой то конфигурации - оформляйте issue, будем разбираться вместе.
