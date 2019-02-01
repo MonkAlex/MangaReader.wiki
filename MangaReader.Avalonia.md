@@ -24,10 +24,13 @@
 
 ### MacOS
 
-Работа на MacOS не проверена.
-
 Общие требования от netcore2 - https://docs.microsoft.com/ru-ru/dotnet/core/macos-prerequisites?tabs=netcore2x
 
+Проверена работа на MacOS 10.13
+
+Нужно дополнительно установить `brew install mono-libgdiplus`
+
+Для запуска нужно отметить файл MangaReader.Avalonia как исполняемый и исполнить.
 
 ## Не работает?
 
